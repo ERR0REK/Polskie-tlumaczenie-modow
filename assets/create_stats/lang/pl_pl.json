@@ -6122,7 +6122,7 @@
   "message.create_stats.security_locker.now_personal": "Ten sejf jest twój. Skradnij się i użyj go, by to zmienić albo zmienić kod.",
   "message.create_stats.station_link.not_ready": "Ta stacja nie jest jeszcze gotowa do połączenia.",
   "message.create_stats.stats_handheld.cleared": "Statystyki Handheld link cleared.",
-  "message.create_stats.stats_handheld.linked": "Statystyki Handheld linked to %s",
+  "message.create_stats.stats_handheld.linked": "Statystyki Ręczne połączone z %s",
   "message.create_stats.stats_panel.mk3_range": "§6Zakres czasu: §f%s",
   "message.create_stats.stats_panel.view": "§6Widok: §f%s",
   "message.create_stats.stats_recorder.memory_cog_full": "[Rejestrator Statystyk] To Koło Pamięci zawiera już dane.",

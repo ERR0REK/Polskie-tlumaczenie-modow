@@ -254,7 +254,7 @@
   "gui.sophisticatedstorage.linked_storage.secondary": "Połączony magazyn",
   "gui.sophisticatedstorage.settings.storage": "Przechowywanie",
   "gui.sophisticatedstorage.settings.storage.tooltip": "Ustawienia przechowywania",
-  "gui.sophisticatedstorage.back_to_storage.tooltip": "Back To Przechowywanie",
+  "gui.sophisticatedstorage.back_to_storage.tooltip": "Wróć do Przechowywania",
   "gui.sophisticatedstorage.upgrades.buttons.allow": "Zezwól",
   "gui.sophisticatedstorage.upgrades.buttons.block": "Blok",
   "gui.sophisticatedstorage.upgrades.buttons.match_storage_contents": "Match Przechowywanie Contents",

@@ -1,1 +1,6 @@
-
+.freebuff/
+*.zip
+graphify-out/
+*.py
+*.json
+*.md

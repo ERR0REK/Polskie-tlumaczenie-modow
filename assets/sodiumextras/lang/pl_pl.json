@@ -126,6 +126,6 @@
   "sodium.extras.options.others.page": "Inne",
   "sodium.extras.options.others.borderless.attachmode.title": "Pełny Ekran Bez Obramowania na F11",
   "sodium.extras.options.others.borderless.attachmode.desc": "Konfiguruje jak Pełny Ekran Bez Obramowania ma być dołączony",
-  "sodium.extras.options.others.languagescreen.fastreload.title": "Szybki Language Reload",
+  "sodium.extras.options.others.languagescreen.fastreload.title": "Szybkie Przeładowanie Języka",
   "sodium.extras.options.others.languagescreen.fastreload.desc": "Jeśli włączone, aktualizacje języka przeładowują tylko język zamiast wszystkich zasobów, o 99,9% więcej prędkości"
 }

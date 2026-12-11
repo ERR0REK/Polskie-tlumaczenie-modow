@@ -1055,7 +1055,7 @@
   "oritech.configuration.reactorMaxEnergyStored": "Maximum Energia Stored",
   "oritech.configuration.basicJetpack": "Podstawowy jetpack",
   "oritech.configuration.tightMachineFrameHitboxes": "Tight Maszyna Frame Hitboxes",
-  "oritech.configuration.stopOnEnergyFull": "Stop On Energia Full",
+  "oritech.configuration.stopOnEnergyFull": "Zatrzymaj przy Pełnej Energii",
   "oritech.configuration.minRange": "Minimum Zasięg",
   "oritech.configuration.blockBreakSpeed": "Prędkość niszczenia",
   "oritech.configuration.charger": "Ładowarka",
